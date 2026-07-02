@@ -1,0 +1,64 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+h1{
+    background-color: rgb(1, 1, 40);
+    color: white;
+    height: 5rem;
+    line-height: 5rem;
+}
+.choices{
+    display: flex;
+    justify-content:center;
+    align-items: center;
+   gap: 3rem;
+    margin-top: 5rem;
+}
+.ch{
+   height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    border-radius: 50%;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    color: whitesmoke;
+}
+.ch:hover{
+    opacity: 0.5;
+    cursor: pointer;
+}
+#rock{
+    background-color: rgb(217, 74, 98);
+}
+#paper{
+    background-color: rgb(140, 23, 103);
+}
+#scissor{
+    background-color: rgb(119, 181, 208);
+}
+.s-board{
+    display:  flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5rem;
+    font-size: 2rem;
+    margin: 3rem;
+}
+#user-s,#com-s{
+   font-size: 4rem;
+}
+.msg-con{
+    margin-top: 5rem;
+}
+#msg{
+    background-color: #081b31;
+    color: antiquewhite;
+    font-size: 2rem;
+    display:  inline;
+    padding: 1rem;
+    border-radius: 1rem;
+}
